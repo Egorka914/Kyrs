@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freed Family — ГВОЗДИ В КАЙФ! Обучение проводников с Ольгой и Романом</title>
+    <meta name="description" content="4-недельный интенсив обучения проводников гвоздестояния. 600+ выпускников. Удостоверение гособразца. Старт 28 октября.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Фоновые элементы -->
+    <div class="background-elements">
+        <div class="floating-orb orb-1"></div>
+        <div class="floating-orb orb-2"></div>
+        <div class="floating-orb orb-3"></div>
+        <div class="floating-particle particle-1"></div>
+        <div class="floating-particle particle-2"></div>
+        <div class="floating-particle particle-3"></div>
+    </div>
+
+    <div class="container" id="top">
+        <!-- Уведомление социального доказательства -->
+        <div class="social-proof-notification">
+            <span>🎯 <strong>Только что записался:</strong> <span id="current-user">Алексей из Москвы</span></span>
+        </div>
+
+        <!-- Шапка -->
+        <header>
+            <div class="brand">
+                <div class="logo" aria-hidden="true">
+                    <svg width="38" height="38" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="10" r="2.6" fill="var(--accent)" opacity="0.2"/>
+                        <path d="M12 2v2M12 20v2M4.5 6.5l1.4 1.4M18.1 17.5l1.4 1.4M2 12h2M20 12h2M4.5 17.5l1.4-1.4M18.1 6.5l1.4-1.4" stroke="var(--accent)" stroke-width="1.2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div>
+                    <h4>Freed Family</h4>
+                    <p>ГВОЗДИ В КАЙФ!</p>
+                </div>
+            </div>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="mainNav" aria-label="Основная навигация">
+                <a href="#about" onclick="closeMobileMenu()">О курсе</a>
+                <a href="#why-us" onclick="closeMobileMenu()">Почему мы</a>
+                <a href="#science" onclick="closeMobileMenu()">Безопасность</a>
+                <a href="#target" onclick="closeMobileMenu()">Для кого</a>
+                <a href="#program" onclick="closeMobileMenu()">Программа</a>
+                <a href="#pricing" onclick="closeMobileMenu()">Тарифы</a>
+                <a href="#faq" onclick="closeMobileMenu()">FAQ</a>
+                <a href="#testimonials" onclick="closeMobileMenu()">Отзывы</a>
+                <a class="cta" href="#signup" onclick="closeMobileMenu()">Записаться</a>
+            </nav>
+        </header>
+
+        <!-- Герой-секция -->
+        <section class="hero" role="banner" aria-labelledby="hero-heading">
+            <div class="hero-left">
+                <div class="kicker reveal">Обучение проводников за 4 недели</div>
+                <h1 class="reveal" id="hero-heading">ГВОЗДИ В КАЙФ!</h1>
+                <p class="lead reveal">Живой курс с Ольгой и Романом. <strong>600+ выпускников</strong>. Удостоверение гособразца.</p>
+
+                <div class="muted" style="margin-bottom:18px">
+                    🚀 <strong>Старт потока — 28 октября.</strong> Онлайн в Telegram. Эфиры + записи.
+                </div>
+
+                <div class="cta-row reveal">
+                    <button class="btn primary" onclick="scrollToSection('pricing')" aria-label="Посмотреть программу и цены">
+                        Программа и цены
+                    </button>
+                    <button class="btn ghost" onclick="openApplicationModal()" aria-label="Записаться на курс">
+                        Записаться на курс
+                    </button>
+                </div>
+
+                <!-- Шильдики -->
+                <div class="badges-container reveal">
+                    <div class="badge">🎓 Удостоверение</div>
+                    <div class="badge">👥 Сообщество</div>
+                    <div class="badge">💼 Первые клиенты</div>
+                    <div class="badge">🕒 4 недели</div>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <!-- Видео-визитка -->
+                <div class="hero-card reveal">
+                    <div class="video-placeholder">
+                        <div class="video-poster">
+                            <div class="video-overlay"></div>
+                            <button class="play-button" aria-label="Посмотреть видео о курсе" onclick="openVideoModal()">
+                                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="12" fill="rgba(255,255,255,0.9)"/>
+                                    <path d="M9.5 7.5V16.5L16.5 12L9.5 7.5Z" fill="var(--accent)"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Обратный отсчет -->
+        <section id="countdown" class="reveal" aria-labelledby="countdown-heading">
+            <h3 id="countdown-heading">До начала следующего потока осталось:</h3>
+            <div class="countdown-container">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="countdown-days" aria-live="polite">14</span>
+                    <span class="countdown-label">дней</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="countdown-hours" aria-live="polite">08</span>
+                    <span class="countdown-label">часов</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="countdown-minutes" aria-live="polite">45</span>
+                    <span class="countdown-label">минут</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="countdown-seconds" aria-live="polite">30</span>
+                    <span class="countdown-label">секунд</span>
+                </div>
+            </div>
+            <p class="countdown-note">⚡ Успейте записаться по текущей цене</p>
+        </section>
+
+        <!-- Результаты выпускников -->
+        <section id="results" class="reveal">
+            <h3>Результаты наших выпускников</h3>
+            <div class="card-row">
+                <div class="card reveal">
+                    <div class="icon">💰</div>
+                    <h4>Доход от 25 000₽</h4>
+                    <p class="muted">Выпускники начинают зарабатывать уже в первый месяц после курса</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon">👥</div>
+                    <h4>3-5 клиентов</h4>
+                    <p class="muted">Среднее количество первых клиентов после прохождения этапа "Проводник"</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon">⏱️</div>
+                    <h4>4 недели</h4>
+                    <p class="muted">От нуля до профессионального проводника практики гвоздестояния</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- О курсе -->
+        <section id="about" class="reveal">
+            <h3>О курсе</h3>
+            <p class="muted">4-недельный интенсив для тех, кто хочет стать проводником в практике стояния на гвоздях. Под руководством Ольги и Романа вы освоите не только технику, но и методику преподавания, психологию работы с клиентами и построение собственной практики.</p>
+
+            <div class="card-row">
+                <div class="card reveal">
+                    <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 5 5 .5-4 3 1 5-5-2-5 2 1-5-4-3 5-.5 3-5z" stroke="var(--accent)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h4>Удостоверение</h4>
+                    <p class="muted">Государственного образца после успешного завершения курса</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="var(--accent)" stroke-width="1.2"/></svg></div>
+                    <h4>Поддержка</h4>
+                    <p class="muted">Кураторы и менторы на протяжении всего обучения</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 12h18M12 3v18" stroke="var(--accent)" stroke-width="1.2"/></svg></div>
+                    <h4>Практика</h4>
+                    <p class="muted">Реальные кейсы и отработка навыков с клиентами</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Почему мы -->
+        <section id="why-us" class="reveal">
+            <h3>Почему мы</h3>
+            <div class="card-row">
+                <div class="card reveal">
+                    <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 5 5 .5-4 3 1 5-5-2-5 2 1-5-4-3 5-.5 3-5z" stroke="var(--accent)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h4>Ольга и Роман Хватик</h4>
+                    <p class="muted">Создатели курса «Гвозди в кайф!», называют себя отцом и матерью гвоздей</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="var(--accent)" stroke-width="1.2"/></svg></div>
+                    <h4>600+ выпускников</h4>
+                    <p class="muted">3000+ поставили на гвозди, 2000+ авторских досок</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 12h18M12 3v18" stroke="var(--accent)" stroke-width="1.2"/></svg></div>
+                    <h4>Опыт ведения</h4>
+                    <p class="muted">Практик, туров, ретритов, обучения преподавателей</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 5 5 .5-4 3 1 5-5-2-5 2 1-5-4-3 5-.5 3-5z" stroke="var(--accent)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h4>Быстрый результат</h4>
+                    <p class="muted">Выпускники начинают зарабатывать уже в первый месяц</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Научно и безопасно -->
+        <section id="science" class="reveal">
+            <h3>Научно и безопасно</h3>
+            
+            <div class="accordion">
+                <div class="accordion-item reveal">
+                    <button class="accordion-header">
+                        <span>Как это влияет на тело?</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <ul>
+                            <li><strong>Активация механизма «контролируемого стресса»:</strong> сначала симпатика (напряжение), затем парасимпатика (расслабление и ясность)</li>
+                            <li><strong>Нормализация тонуса сосудов и микроциркуляции;</strong> выравнивание вегетатики</li>
+                            <li><strong>Укрепление телесной осознанности:</strong> внимание к дыханию, опорам, сигналам тела</li>
+                            <li><strong>Тренировка стресс-резильентности:</strong> перенос навыков в обычную жизнь</li>
+                            <li><strong>Безопасность обеспечивается:</strong> разминка, пошаговое увеличение времени, работа с дыханием и вниманием, соблюдение противопоказаний</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <button class="accordion-header">
+                        <span>Противопоказания</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="contraindications-grid">
+                            <div class="contraindication-type">
+                                <h4>Абсолютные:</h4>
+                                <ul>
+                                    <li>Острые лихорадочные состояния</li>
+                                    <li>Свежие травмы стоп/голеностопа, незажившие раны</li>
+                                    <li>Декомпенсированные сердечно-сосудистые заболевания, недавно перенесённый инфаркт/инсульт</li>
+                                    <li>Эпилепсия без стабильной ремиссии</li>
+                                    <li>Психозы/острые психические эпизоды</li>
+                                    <li>Третий триместр беременности</li>
+                                </ul>
+                            </div>
+                            <div class="contraindication-type">
+                                <h4>Относительные (по согласованию с врачом/инструктором):</h4>
+                                <ul>
+                                    <li>Варикоз/тромбофлебит (стадия, рекомендации врача)</li>
+                                    <li>Гипертония/гипотония (контроль давления, мягкий режим)</li>
+                                    <li>Беременность I–II триместр (только мягкие практики, без болевого преодоления)</li>
+                                    <li>Сахарный диабет (контроль сахара, защита кожи стоп)</li>
+                                    <li>Дерматологические состояния стоп</li>
+                                    <li>Повышенная тревога/панические эпизоды (мягкий вход, дыхание, возможность прекратить)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="safety-note">
+                            <strong>Важно:</strong> мы практикуем мягко, без героизма; каждый участник может выйти с досок в любой момент.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <button class="accordion-header">
+                        <span>Мифы и факты</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="myths-facts">
+                            <div class="myth-fact-item">
+                                <div class="myth">Миф: «Нервные окончания привыкают и перестают адекватно реагировать на боль»</div>
+                                <div class="fact">Факт: Болезненность снижается за счёт внимания/дыхания и перераспределения давления; болевая чувствительность остаётся функциональной — мы не «ломаем» нервную систему, а тренируем регуляцию</div>
+                            </div>
+                            <div class="myth-fact-item">
+                                <div class="myth">Миф: «Гвозди — только для избранных/аскетов»</div>
+                                <div class="fact">Факт: Практика доступна большинству при соблюдении техники и противопоказаний; вход — мягкий, по шагам</div>
+                            </div>
+                            <div class="myth-fact-item">
+                                <div class="myth">Миф: «Женщинам нельзя / вредно для репродуктивной системы»</div>
+                                <div class="fact">Факт: Мягкая практика с вниманием к телу безопасна; многие женщины отмечают улучшение самочувствия и состояния нервной системы</div>
+                            </div>
+                            <div class="myth-fact-item">
+                                <div class="myth">Миф: «Это обязательно очень больно»</div>
+                                <div class="fact">Факт: Порог ощущения быстро снижается: дыхание + внимание + правильный шаг/время = управляемый дискомфорт вместо страдания</div>
+                            </div>
+                            <div class="myth-fact-item">
+                                <div class="myth">Миф: «От гвоздей остаются травмы»</div>
+                                <div class="fact">Факт: При правильном шаге/стойке/времени кожа адаптируется; микроповреждения исключаются, а стопы становятся крепче</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Для кого -->
+        <section id="target" class="reveal">
+            <h3>Для кого этот курс</h3>
+            <div class="card-row">
+                <div class="card reveal">
+                    <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 5 5 .5-4 3 1 5-5-2-5 2 1-5-4-3 5-.5 3-5z" stroke="var(--accent)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h4>Мамам / ресурс</h4>
+                    <p class="muted">5–10 минут практики — быстрая перезагрузка и спокойствие в течение дня</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="var(--accent)" stroke-width="1.2"/></svg></div>
+                    <h4>Ищу профессию</h4>
+                    <p class="muted">Пошаговая подготовка проводника + выход на первых клиентов</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 12h18M12 3v18" stroke="var(--accent)" stroke-width="1.2"/></svg></div>
+                    <h4>Психологи/коучи</h4>
+                    <p class="muted">Сильный телесный инструмент + чёткие протоколы безопасности</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 5 5 .5-4 3 1 5-5-2-5 2 1-5-4-3 5-.5 3-5z" stroke="var(--accent)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h4>Мужчины / сила</h4>
+                    <p class="muted">Тренировка воли, фокуса и стресс-устойчивости</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="var(--accent)" stroke-width="1.2"/></svg></div>
+                    <h4>40+ / новый старт</h4>
+                    <p class="muted">Экологичная практика, которую можно передавать дальше</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Программа -->
+        <section id="program" class="reveal">
+            <h3>📅 Подробное расписание курса «ГВОЗДИ В КАЙФ!»</h3>
+            
+            <div class="program-info">
+                <strong>Формат:</strong> онлайн в Telegram<br>
+                <strong>Живые эфиры:</strong> все остаются в записи<br>
+                <strong>Теоретическая часть:</strong> до 2 часов (вечерние эфиры)<br>
+                <strong>Практическая часть:</strong> до 60 минут (утренние эфиры)<br>
+                <strong>Участники получают:</strong> чек-листы, рабочие тетради и материалы для саморефлексии
+            </div>
+
+            <div class="program-timeline">
+                <!-- НЕДЕЛЯ 1 -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker">1</div>
+                    <div class="timeline-content">
+                        <h4>🔹 НЕДЕЛЯ 1 — ЭТАП «ПОДГОТОВКА»</h4>
+                        <p class="muted"><strong>Формат:</strong> теоретические эфиры до 2 часов (вечерние)</p>
+                        <ul>
+                            <li>Воздействие практики на тело, душу и разум</li>
+                            <li>Научные факты о влиянии на нервную систему</li>
+                            <li>Основы дыхательных практик</li>
+                            <li>Медитация и звучание</li>
+                            <li>Первые мягкие подходы к практике</li>
+                            <li>Медитация звучания и секреты счастья</li>
+                        </ul>
+                        <div class="timeline-tools">
+                            <strong>Инструменты:</strong> рабочая тетрадь, чек-листы по безопасности, дневник саморефлексии
+                        </div>
+                    </div>
+                </div>
+
+                <!-- НЕДЕЛИ 2-3 -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker">2-3</div>
+                    <div class="timeline-content">
+                        <h4>🔹 НЕДЕЛИ 2-3 — ЭТАП «ОСВОБОЖДЕНИЕ И НАПОЛНЕНИЕ»</h4>
+                        <p class="muted"><strong>Формат:</strong> ежедневные утренние практики до 60 минут</p>
+                        
+                        <div class="states-grid">
+                            <div>
+                                <strong>Освобождение:</strong>
+                                <ul>
+                                    <li>Обида</li>
+                                    <li>Вина</li>
+                                    <li>Стыд</li>
+                                    <li>Зависть</li>
+                                    <li>Гордыня</li>
+                                    <li>Ревность</li>
+                                    <li>Страх</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <strong>Наполнение:</strong>
+                                <ul>
+                                    <li>Благодарность</li>
+                                    <li>Смелость</li>
+                                    <li>Радость</li>
+                                    <li>Доверие</li>
+                                    <li>Любовь</li>
+                                    <li>Экстаз</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <p class="muted">Каждый день — новое состояние, новая глубина проживания</p>
+                    </div>
+                </div>
+
+                <!-- НЕДЕЛЯ 4 -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker">4</div>
+                    <div class="timeline-content">
+                        <h4>🔹 НЕДЕЛЯ 4 — ЭТАП «ПРОВОДНИК»</h4>
+                        <p class="muted"><strong>Формат:</strong> теоретико-практические эфиры</p>
+                        <ul>
+                            <li>Алгоритм выхода на первых 3–5 клиентов</li>
+                            <li>Ведение индивидуальных и групповых сессий</li>
+                            <li>Психология клиента и структура процесса</li>
+                            <li>SMM и создание личного бренда</li>
+                            <li>Денежное мышление и формирование пакетов услуг</li>
+                            <li>Использование AI для контента</li>
+                            <li>Ораторское искусство</li>
+                            <li>Аттестация и сертификация</li>
+                        </ul>
+                        <div class="timeline-tools">
+                            <strong>Результат:</strong> готовность проводить практики, создавать группы и зарабатывать
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ИТОГИ -->
+            <div class="program-summary">
+                <h4>🎓 ИТОГО КУРСА:</h4>
+                <div class="summary-grid">
+                    <div><strong>1 неделя</strong> — Подготовка: теория, безопасность, дыхание, медитация, первые практики</div>
+                    <div><strong>2–3 недели</strong> — Освобождение и Наполнение: ежедневные телесные практики, полная эмоциональная трансформация</div>
+                    <div><strong>4 неделя</strong> — Проводник: реализация, профессия, первые клиенты, продвижение, деньги и уверенность</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Цены -->
+        <section id="pricing" class="reveal">
+            <h3>Тарифы</h3>
+            <div class="pricing-container">
+                <div class="pricing-card reveal">
+                    <h4>✨ Самостоятельный</h4>
+                    <div class="price">30 000 ₽</div>
+                    <ul class="features">
+                        <li>Обучающие материалы курса на канале</li>
+                        <li>Теоретические эфиры в режиме онлайн</li>
+                        <li>Практики в режиме онлайн</li>
+                        <li>Домашние задания</li>
+                        <li>Чат с единомышленниками (с поддержкой кураторов)</li>
+                        <li>Доступ к материалам курса на 2 месяца</li>
+                        <li>Удостоверение или сертификат, подтверждающий прохождение курса «ГВОЗДИ В КАЙФ!»</li>
+                    </ul>
+                    <button class="btn ghost" onclick="openApplicationModal('Самостоятельный')">Выбрать «Самостоятельный»</button>
+                </div>
+                
+                <div class="pricing-card featured reveal">
+                    <div class="featured-badge">Популярный</div>
+                    <h4>✨ ПОД КРЫЛЫШКОМ</h4>
+                    <div class="price">60 000 ₽</div>
+                    <ul class="features">
+                        <li>Всё, что в тарифе «Самостоятельный»</li>
+                        <li>Личное сопровождение от старта до конца курса от кураторов-наставников</li>
+                        <li>Проверка домашних заданий, ежедневная обратная связь от кураторов-наставников</li>
+                        <li>Партнёрские отношения с брендом Freed Doski</li>
+                        <li>Пожизненное участие в сообществе Freed Family</li>
+                        <li>Доступ к материалам курса навсегда</li>
+                    </ul>
+                    <button class="btn primary" onclick="openApplicationModal('Под крылышком')">Выбрать «Наставничество + Этап Проводник»</button>
+                </div>
+                
+                <div class="pricing-card reveal">
+                    <div class="limited-badge">Осталось 2 места</div>
+                    <h4>✨ НА МАКСИМАЛКАХ</h4>
+                    <div class="price">150 000 ₽</div>
+                    <ul class="features">
+                        <li>Всё, что в тарифе «Самостоятельный»</li>
+                        <li>Личное сопровождение от старта до конца курса от Романа и Ольги</li>
+                        <li>Разбор ситуаций, постановка намерения, проверка домашних заданий, ежедневная ОС</li>
+                        <li>Возможность стать частью команды Freed family, стать куратором-наставником «ГВОЗДИ В КАЙФ!»</li>
+                        <li>Подарок — комплект SAT-HU (доски Садху) на выбор</li>
+                    </ul>
+                    <button class="btn primary" onclick="openApplicationModal('На максималках')">Забронировать наставничество авторов</button>
+                </div>
+            </div>
+            
+            <div class="pricing-note">
+                «Удостоверение государственного образца — по итогам аттестации».
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="reveal">
+            <h3>Часто задаваемые вопросы</h3>
+            
+            <div class="accordion">
+                <div class="accordion-item reveal">
+                    <button class="accordion-header">
+                        <span>Больно ли это?</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Первые минуты — да, это дискомфорт. Мы уменьшаем боль дыханием, вниманием, правильной стойкой и шагом досок. Через 1–3 подхода тело адаптируется, включается парасимпатика: становится спокойно и ровно.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <button class="accordion-header">
+                        <span>С чего начать дома? (пошагово)</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <ol>
+                            <li>Разминка стоп/голеностопа 2–3 мин.</li>
+                            <li>Дыхание с акцентом на длинный выдох (в два раза длиннее вдоха).</li>
+                            <li>Стойка на доски на 1–2 минуты, шаг 8–10 мм (начинающим), стопы тёплые/сухие.</li>
+                            <li>Внимание в опоры: пятки — подушки — пальцы, макушка вверх.</li>
+                            <li>Выход — на выдохе, спокойно.</li>
+                            <li>Прогрессия: +1 минута каждые 1–2 практики, отслеживая состояние.</li>
+                            <li>Остановиться при головокружении/онемении/резкой боли.</li>
+                            <li>После — вода/тёплая ванночка/самомассаж стоп.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <button class="accordion-header">
+                        <span>Кому нельзя?</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <p><strong>Абсолютные противопоказания:</strong> острые лихорадочные состояния, свежие травмы стоп/голеностопа, незажившие раны, декомпенсированные сердечно-сосудистые заболевания, недавно перенесённый инфаркт/инсульт, эпилепсия без стабильной ремиссии, психозы/острые психические эпизоды, третий триместр беременности.</p>
+                        <p><strong>Относительные (по согласованию с врачом/инструктором):</strong> варикоз/тромбофлебит, гипертония/гипотония, беременность I–II триместр, сахарный диабет, дерматологические состояния стоп, повышенная тревога/панические эпизоды.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <button class="accordion-header">
+                        <span>В чём польза?</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>Стресс-резильентность: тренировка «контролируемого стресса»</li>
+                            <li>Нормализация тонуса сосудов и микроциркуляции</li>
+                            <li>Укрепление телесной осознанности</li>
+                            <li>Выравнивание вегетатики</li>
+                            <li>Тренировка воли и фокуса</li>
+                            <li>Эмоциональная разрядка и ясность ума</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <button class="accordion-header">
+                        <span>Как выбрать доски?</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <ul>
+                            <li><strong>Начинающим:</strong> шаг 8–10 мм, количество гвоздей — 108–200, материал — бук/дуб</li>
+                            <li><strong>Опытным:</strong> шаг 6–8 мм, количество гвоздей — 200–400</li>
+                            <li><strong>Профессионалам:</strong> шаг 4–6 мм, количество гвоздей — 400–1000</li>
+                            <li>Обратите внимание на качество гвоздей — они должны быть заточенными и прочными</li>
+                            <li>Проверьте устойчивость конструкции</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Отзывы -->
+        <section id="testimonials" class="reveal">
+            <h3>Отзывы</h3>
+            
+            <div class="testimonials-container">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="8" r="4" stroke="var(--accent)" stroke-width="1.2"/>
+                                <path d="M5 20v-2a7 7 0 0 1 14 0v2" stroke="var(--accent)" stroke-width="1.2"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Мария, 32 года</h4>
+                            <p class="muted">Психолог, Москва</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>«После курса я стала увереннее вести сессии. Добавила гвозди в свою практику — клиенты в восторге! Первый месяц уже вышла на 25 000 рублей дополнительного дохода.»</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="8" r="4" stroke="var(--accent)" stroke-width="1.2"/>
+                                <path d="M5 20v-2a7 7 0 0 1 14 0v2" stroke="var(--accent)" stroke-width="1.2"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Алексей, 41 год</h4>
+                            <p class="muted">Предприниматель, СПб</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>«Искал инструмент для управления стрессом. Гвозди дали то, что нужно: 10 минут утром — и день проходит спокойно и продуктивно. Теперь рекомендую всей команде.»</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="8" r="4" stroke="var(--accent)" stroke-width="1.2"/>
+                                <path d="M5 20v-2a7 7 0 0 1 14 0v2" stroke="var(--accent)" stroke-width="1.2"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Ольга, 28 лет</h4>
+                            <p class="muted">Мама в декрете, Екатеринбург</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>«Как маме двоих детей, мне важно быстро восстанавливаться. 5 минут на гвоздях заменяют час отдыха! Уже провела первые практики для подруг — все в восторге.»</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма регистрации -->
+        <section id="signup" class="reveal">
+            <h3>Записаться на курс</h3>
+            <p class="muted">Оставьте заявку, и мы свяжемся с вами для консультации и ответим на все вопросы</p>
+            
+            <div class="signup-container">
+                <form class="signup-form" id="signupForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Имя *</label>
+                        <input type="text" id="name" name="name" required aria-required="true">
+                        <div class="field-error" id="name-error"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required aria-required="true">
+                        <div class="field-error" id="email-error"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон *</label>
+                        <input type="tel" id="phone" name="phone" required aria-required="true">
+                        <div class="field-error" id="phone-error"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="tariff">Интересующий тариф *</label>
+                        <select id="tariff" name="tariff" required aria-required="true">
+                            <option value="">Выберите тариф</option>
+                            <option value="Самостоятельный">Самостоятельный (30 000 ₽)</option>
+                            <option value="Под крылышком">Под крылышком (60 000 ₽)</option>
+                            <option value="На максималках">На максималках (150 000 ₽)</option>
+                        </select>
+                        <div class="field-error" id="tariff-error"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Ваш вопрос (необязательно)</label>
+                        <textarea id="message" name="message" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn primary" id="submitBtn">Отправить заявку</button>
+                    <p class="form-note muted">
+                        Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности
+                    </p>
+                </form>
+            </div>
+        </section>
+
+        <!-- Финальный CTA -->
+        <section class="final-cta reveal">
+            <div class="final-cta-content">
+                <h3>Готовы изменить свою жизнь?</h3>
+                <p>Присоединяйтесь к 600+ выпускникам, которые уже прошли трансформацию</p>
+                <div class="cta-row">
+                    <button class="btn primary" onclick="openApplicationModal()">Забронировать место</button>
+                    <button class="btn ghost" onclick="scrollToSection('pricing')">Выбрать тариф</button>
+                </div>
+                <p class="muted">
+                    🎁 При ранней регистрации — бонусный модуль "Продвижение в соцсетях"
+                </p>
+            </div>
+        </section>
+    </div>
+
+    <!-- ФУТЕР НА ВСЮ ШИРИНУ -->
+    <footer class="full-width-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="brand">
+                    <div class="logo" aria-hidden="true">
+                        <svg width="38" height="38" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="10" r="2.6" fill="var(--accent)" opacity="0.2"/>
+                            <path d="M12 2v2M12 20v2M4.5 6.5l1.4 1.4M18.1 17.5l1.4 1.4M2 12h2M20 12h2M4.5 17.5l1.4-1.4M18.1 6.5l1.4-1.4" stroke="var(--accent)" stroke-width="1.2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4>Freed Family</h4>
+                        <p>ГВОЗДИ В КАЙФ!</p>
+                    </div>
+                </div>
+                <p class="muted">Обучение проводников за 4 недели. 600+ выпускников. Удостоверение гособразца.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.2"/>
+                            <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="1.2"/>
+                        </svg>
+                        <span>Dolika27@mail.ru</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z" stroke="currentColor" stroke-width="1.2"/>
+                        </svg>
+                        <span>+7 (918) 522-04-23</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 5l-9 4-9-4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12l-9 4-9-4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M3 5v14c0 1.1.9 2 2 2h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2z" stroke="currentColor" stroke-width="1.2"/>
+                        </svg>
+                        <span>@freedola</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Юридическая информация</h4>
+                <div class="legal-links">
+                    <a href="#">Публичная оферта</a>
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Реквизиты</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Мы в соцсетях</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Telegram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 5L2 12.5L9 15M21 5L15 21L9 15M21 5L9 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="WhatsApp">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="ВКонтакте">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14 7h3a1 1 0 011 1v8a1 1 0 01-1 1h-3v-4h1.5l.5-2h-2V9a1 1 0 011-1h1V7z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 21a9 9 0 100-18 9 9 0 000 18z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="18" cy="6" r="1" fill="currentColor"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                <p>&copy; 2025 Freed Family. Все права защищены.</p>
+                <p>Сайт разработан <a href="https://sampetro-solutions.ru" target="_blank">SamPetro-Solutions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно заявки -->
+    <div class="modal" id="applicationModal" aria-hidden="true" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeApplicationModal()" aria-label="Закрыть окно">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <h3 id="modal-title">Записаться на курс</h3>
+            <p class="muted">Оставьте заявку, и мы свяжемся с вами для консультации в течение 15 минут</p>
+            
+            <form class="modal-form" id="modalApplicationForm" novalidate>
+                <div class="form-group">
+                    <label for="modalName">Имя *</label>
+                    <input type="text" id="modalName" name="name" required aria-required="true">
+                    <div class="field-error" id="modalName-error"></div>
+                </div>
+                <div class="form-group">
+                    <label for="modalEmail">Email *</label>
+                    <input type="email" id="modalEmail" name="email" required aria-required="true">
+                    <div class="field-error" id="modalEmail-error"></div>
+                </div>
+                <div class="form-group">
+                    <label for="modalPhone">Телефон *</label>
+                    <input type="tel" id="modalPhone" name="phone" required aria-required="true">
+                    <div class="field-error" id="modalPhone-error"></div>
+                </div>
+                <div class="form-group">
+                    <label for="modalTariff">Интересующий тариф *</label>
+                    <select id="modalTariff" name="tariff" required aria-required="true">
+                        <option value="">Выберите тариф</option>
+                        <option value="Самостоятельный">Самостоятельный (30 000 ₽)</option>
+                        <option value="Под крылышком">Под крылышком (60 000 ₽)</option>
+                        <option value="На максималках">На максималках (150 000 ₽)</option>
+                    </select>
+                    <div class="field-error" id="modalTariff-error"></div>
+                </div>
+                <div class="form-group">
+                    <label for="modalMessage">Ваш вопрос (необязательно)</label>
+                    <textarea id="modalMessage" name="message" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn primary" id="modalSubmitBtn">
+                    Отправить заявку
+                </button>
+                <p class="form-note muted">
+                    Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Модальное окно видео -->
+    <div class="modal" id="videoModal" aria-hidden="true" aria-labelledby="video-title">
+        <div class="modal-content video-modal">
+            <button class="modal-close" onclick="closeVideoModal()" aria-label="Закрыть видео">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <h3 id="video-title">Видео о курсе "Гвозди в кайф!"</h3>
+            <div class="video-container">
+                <!-- Здесь будет встроенное видео -->
+                <div class="video-placeholder">
+                    <p>Видео будет загружено здесь</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   <script src="script.js"></script>
+</body>
+</html>
